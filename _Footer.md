@@ -1,0 +1,1 @@
+© 2022 · Stefan van der Kort · Alle rechten voorbehouden
