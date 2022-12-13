@@ -1,6 +1,31 @@
 ## Je hebt minstens tien interactie experimenten in code geïmplementeerd
 
+
+
 ## Alle schetsen voor interacties zijn opgenomen in je wiki
+<img width="400" alt="Schermafbeelding 2022-12-13 om 12 53 11" src="https://user-images.githubusercontent.com/89298385/207311329-b97886b5-bde6-42cf-ba25-15ccae110d42.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 24" src="https://user-images.githubusercontent.com/89298385/207311341-a5b08c45-aebf-46cb-a82d-e249bb3cd625.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 40" src="https://user-images.githubusercontent.com/89298385/207311347-02eabecd-f96f-4b82-9fed-880f2d7c7f12.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 48" src="https://user-images.githubusercontent.com/89298385/207311350-fd04fbf7-b508-43b2-81fc-554b46f5178b.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 55" src="https://user-images.githubusercontent.com/89298385/207311354-0e14f1de-33ea-4a71-b4a0-c61351170f10.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 02" src="https://user-images.githubusercontent.com/89298385/207311357-c7410a24-0832-4de5-a493-6b22eed91f0d.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 11" src="https://user-images.githubusercontent.com/89298385/207311364-e4d644dc-3e67-41b6-99bb-ca36f8cb0f03.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 24" src="https://user-images.githubusercontent.com/89298385/207311367-4b8d1e82-7015-4a5e-b84d-2e657acedf05.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 32" src="https://user-images.githubusercontent.com/89298385/207311372-edc11069-44b9-49fd-a171-94bd87814cd6.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 37" src="https://user-images.githubusercontent.com/89298385/207311377-4161041a-b863-4e54-9fd0-01445b440b93.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 43" src="https://user-images.githubusercontent.com/89298385/207311381-f8c853f4-64fc-452b-95c1-a0a54cdf9b94.png">
+
+
 
 ## Bij elke schets staat een korte beschrijving van de interactie
 
