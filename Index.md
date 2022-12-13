@@ -8,3 +8,5 @@
 > (let op: wees zuinig met codevoorbeelden)
 
 ## Je werk is te bekijken via GitHub pages
+
+[Bekijk het resultaat](https://stefan-espant.github.io/fix-the-flow-ui-events/)
