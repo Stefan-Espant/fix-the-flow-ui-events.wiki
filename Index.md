@@ -1,12 +1,7 @@
 ## Je hebt minstens tien interactie experimenten in code geïmplementeerd
 <img width="1512" alt="Schermafbeelding 2022-12-13 om 09 51 53" src="https://user-images.githubusercontent.com/89298385/207270769-70927ab7-579a-45ae-ad28-483af58574b0.png">
 
-[Ga naar de html](https://stefan-espant.github.io/fix-the-flow-ui-events/)
-
-[Ga naar de css](https://stefan-espant.github.io/fix-the-flow-ui-events/)
-
-[Ga naar de javascript](https://stefan-espant.github.io/fix-the-flow-ui-events/)
-
+[Ga naar de live site](https://stefan-espant.github.io/fix-the-flow-ui-events/)
 
 ## Alle schetsen voor interacties zijn opgenomen in je wiki
 <img width="400" alt="Schermafbeelding 2022-12-13 om 12 53 11" src="https://user-images.githubusercontent.com/89298385/207311329-b97886b5-bde6-42cf-ba25-15ccae110d42.png">
