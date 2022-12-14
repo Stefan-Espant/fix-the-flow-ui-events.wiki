@@ -10,7 +10,6 @@ De eerste interactie had een animatie dat de `a` tag verkleinde. Deze wordt geac
 Zo ziet dat er in `css` en `javascript` eruit.
 
 ```css
-
 @keyframes shrink {
   0%{
     transform: scale(1.0);
@@ -30,17 +29,19 @@ Zo ziet dat er in `css` en `javascript` eruit.
 }
 ```
 ```js
-
 frontend.addEventListener('click', shrinkhandler)
 
 function shrinkhandler() {
   frontend.classList.toggle('shrink')
 }
 ```
+
+
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 40" src="https://user-images.githubusercontent.com/89298385/207311347-02eabecd-f96f-4b82-9fed-880f2d7c7f12.png"><br>
 Het tweede effect was een springende functie met een `duration` van 0.2s waardoor de link hyperactief lijkt.
 Deze wordt geactiveerd door dubbel te klikken. 
+
 ```css
 @keyframes hyper {
   0%{
