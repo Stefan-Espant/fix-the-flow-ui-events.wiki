@@ -100,8 +100,64 @@ and.addEventListener('mouseover', spinninghandler)
 ```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 55" src="https://user-images.githubusercontent.com/89298385/207311354-0e14f1de-33ea-4a71-b4a0-c61351170f10.png"><br>
+Het vierde element wilde ik een trigger effect geven. Dus snel horizontaal schudden en rood branden. Dit zou geactiveerd worden door middel van een `mouseout` event in Javascript.
+Zo had ik dat gerealiseerd:
+
+```css
+  animation-name: triggered;
+  animation-duration: 0.2s;
+  color: var(--highlight-angry);
+  border: var(--line) solid var(--highlight-angry);
+```
+```js
+development.addEventListener('mouseout', triggerhandler)
+```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 02" src="https://user-images.githubusercontent.com/89298385/207311357-c7410a24-0832-4de5-a493-6b22eed91f0d.png"><br>
+Dit element kreeg een disco effect. Zo werd de tekst en de `border` wit en veranderde de kleuren per frame. Het `a` element reageert op een `mouseenter` event.
+
+```css
+.disco { 
+  color: var(--primary);
+  border: var(--line) solid var(--primary);
+}
+
+@keyframes disco {
+  0% {
+    background-color: red;
+    transform: translate(0em, 0em);
+  }
+
+  10% {
+    background-color: orange;  
+    transform: translate(0.5em, 0.5em) rotate(10deg);
+  }
+
+  33% {
+    background-color: turquoise;
+    transform: translate(-0.5em, -0.5em);
+  }
+
+  66% {
+    background-color: dodgerblue;
+    transform: translate(0.5em, 0.5em);
+    transform: translate(0.5em, 0.5em) rotate(-20deg);
+  }
+
+  80% {
+    background-color: violet;
+    transform: translate(-0.5em, -0.5em);
+  }
+
+  100% {
+    background-color: red;
+    transform: translate(0em, 0em);
+  }
+}
+```
+```js
+sprintVijf.addEventListener('mouseenter', discohandler)
+```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 11" src="https://user-images.githubusercontent.com/89298385/207311364-e4d644dc-3e67-41b6-99bb-ca36f8cb0f03.png"><br>
 <br>
@@ -112,10 +168,3 @@ and.addEventListener('mouseover', spinninghandler)
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 37" src="https://user-images.githubusercontent.com/89298385/207311377-4161041a-b863-4e54-9fd0-01445b440b93.png"><br>
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 43" src="https://user-images.githubusercontent.com/89298385/207311381-f8c853f4-64fc-452b-95c1-a0a54cdf9b94.png"><br>
-
-
-
-## Bij elke schets staat een korte beschrijving van de interactie
-
-## Bij elke schets staat een korte uitleg hoe je code werkt
-> (let op: wees zuinig met codevoorbeelden)
