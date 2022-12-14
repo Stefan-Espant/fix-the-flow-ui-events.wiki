@@ -6,12 +6,23 @@
 Eerst had ik genoteerd welke events in Javascript mogelijk zijn. Net als alle animations in css.
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 24" src="https://user-images.githubusercontent.com/89298385/207311341-a5b08c45-aebf-46cb-a82d-e249bb3cd625.png"><br>
-De eerste interactie had een animatie dat de `a` tag verkleinde. 
-<br>
+De eerste interactie had een animatie dat de `a` tag verkleinde. Deze wordt geactiveerd door enkel klikken. 
+Zo ziet dat er in `css` en `javascript eruit`
+
+```css
+.shrink {
+  animation-name: shrink;
+  animation-duration: 0.8s;
+  animation-timing-function: var(--cubic-bezier);
+  animation-iteration-count: infinite;
+}```
+<br><br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 40" src="https://user-images.githubusercontent.com/89298385/207311347-02eabecd-f96f-4b82-9fed-880f2d7c7f12.png"><br>
 Het tweede effect was een springende functie met een `duration` van 0.2s waardoor de link hyperactief lijkt.
-<br>
+Deze wordt geactiveerd door dubbel te klikken. 
+<br><br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 48" src="https://user-images.githubusercontent.com/89298385/207311350-fd04fbf7-b508-43b2-81fc-554b46f5178b.png"><br>
+
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 55" src="https://user-images.githubusercontent.com/89298385/207311354-0e14f1de-33ea-4a71-b4a0-c61351170f10.png"><br>
 <br>
