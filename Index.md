@@ -7,7 +7,7 @@ Eerst had ik genoteerd welke events in Javascript mogelijk zijn. Net als alle an
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 24" src="https://user-images.githubusercontent.com/89298385/207311341-a5b08c45-aebf-46cb-a82d-e249bb3cd625.png"><br>
 De eerste interactie had een animatie dat de `a` tag verkleinde. Deze wordt geactiveerd door enkel klikken. 
-Zo ziet dat er in `css` en `javascript eruit`
+Zo ziet dat er in `css` en `javascript` eruit.
 
 ```css
 
