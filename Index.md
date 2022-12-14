@@ -74,7 +74,30 @@ design.addEventListener('dblclick', hyperhandler)
 ```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 48" src="https://user-images.githubusercontent.com/89298385/207311350-fd04fbf7-b508-43b2-81fc-554b46f5178b.png"><br>
+De derde interactie is een `mouseover` event. Dit is vergelijkbaar met een hover in css. De reactie daarop is een rotatie van de link. 
 
+```css
+@keyframes spinning {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  33% {
+    transform: rotate(180deg);
+  }
+
+  66% {
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+```
+```js
+and.addEventListener('mouseover', spinninghandler)
+```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 55" src="https://user-images.githubusercontent.com/89298385/207311354-0e14f1de-33ea-4a71-b4a0-c61351170f10.png"><br>
 <br>
