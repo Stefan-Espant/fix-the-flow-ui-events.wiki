@@ -37,11 +37,41 @@ function shrinkhandler() {
   frontend.classList.toggle('shrink')
 }
 ```
-<br><br>
+<br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 40" src="https://user-images.githubusercontent.com/89298385/207311347-02eabecd-f96f-4b82-9fed-880f2d7c7f12.png"><br>
 Het tweede effect was een springende functie met een `duration` van 0.2s waardoor de link hyperactief lijkt.
 Deze wordt geactiveerd door dubbel te klikken. 
-<br><br>
+```css
+@keyframes hyper {
+  0%{
+    transform: translateY(0);
+  }
+
+  33% {
+    transform: translateY(-1em);
+  }
+
+  50% {
+    transform: translateY(0.5em);
+  }
+
+  66% {
+    transform: translateY(-2em);
+  }
+
+  80% {
+    transform: translateY(0.5em);
+  }
+
+  100%{
+    transform: translateY(0);
+  }
+}
+```
+```js
+design.addEventListener('dblclick', hyperhandler)
+```
+<br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 53 48" src="https://user-images.githubusercontent.com/89298385/207311350-fd04fbf7-b508-43b2-81fc-554b46f5178b.png"><br>
 
 <br>
