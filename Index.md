@@ -160,11 +160,153 @@ sprintVijf.addEventListener('mouseenter', discohandler)
 ```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 11" src="https://user-images.githubusercontent.com/89298385/207311364-e4d644dc-3e67-41b6-99bb-ca36f8cb0f03.png"><br>
+De zesde interactie was een schommel effect bij een drag of sleep event. De schommel begint linksboven, vervolgens naar rechts, weer links en weer op zijn plaats.
+
+```css
+@keyframes swing {
+  0% {
+    transform: translateX(0em) translateY(0em) rotate(0deg);
+  }
+
+  40%{
+    transform: translateX(-1em)  translateY(-1em) rotate(60deg);
+  }
+
+  50% {
+    transform: translateX(0em)  translateY(-0.5em) rotate(0deg);
+  }
+
+  60% {
+    transform: translateX(1em)  translateY(-1em) rotate(-60deg);
+  }
+
+  70% {
+    transform: translateX(0em)  translateY(-0.5em) rotate(0deg);
+  }
+
+  80% {
+    transform: translateX(-1em)  translateY(-1em)  rotate(60deg);
+  }
+
+  90% {
+    transform: translateX(0em) translateY(0em) rotate(0deg);
+  }
+}
+```
+```js
+fix.addEventListener('drag', swinghandler)
+```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 24" src="https://user-images.githubusercontent.com/89298385/207311367-4b8d1e82-7015-4a5e-b84d-2e657acedf05.png"><br>
+Het zevende effect was een fade effect waarbij de `a` tag naar boven fade en beneden te voorschijn komt. De interaction wordt aangeroepen door een `keydown` effect. Zodra de gebruiker op een toets klikt, animeert het geheel.
+
+```css
+@keyframes fade-up {
+  0% {
+    transform: translateY(0em);
+    opacity: 1;
+  }
+
+  33% {
+    transform: translateY(-1em);
+    opacity: 0;
+  }
+
+  66% {
+    transform: translateY(1em);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0em);
+    opacity: 1;
+  }
+
+}
+```
+```js
+the.addEventListener('keydown', fadeUphandler)
+```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 32" src="https://user-images.githubusercontent.com/89298385/207311372-edc11069-44b9-49fd-a171-94bd87814cd6.png"><br>
+Het achtste element had ik een wapper effect gegeven. Door middel van een scroll effect met je muiswiel `wheel` gaat het element wapperen.
+
+```css
+
+@keyframes flutter {
+  0% {
+    transform: rotateX(0);
+  }
+
+  33% {
+    transform: rotateX(45deg) rotateY(10deg);
+  }
+
+  66% {
+    transform: rotateX(45deg) rotateY(50deg);
+  }
+
+  80% {
+    transform: rotateX(50deg) rotateY(-10deg);
+  }
+
+  100% {
+    transform: rotateX(0);
+  }
+
+}
+```
+```js
+flow.addEventListener('wheel', flutterhandler)
+```
+
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 37" src="https://user-images.githubusercontent.com/89298385/207311377-4161041a-b863-4e54-9fd0-01445b440b93.png"><br>
+De negende interactie had een knijp effect dankzij een `mouseup` effect.
+
+```css
+@keyframes squeeze {
+  0%, 100% {
+    transform: scaleX(1);
+  }
+
+  10% {
+    transform: scaleX(0.6);
+  }
+
+  66% {
+    transform: scaleX(1.2);
+  }
+
+}
+```
+```js
+user.addEventListener('mouseup', squeezehandler)
+```
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-13 om 12 54 43" src="https://user-images.githubusercontent.com/89298385/207311381-f8c853f4-64fc-452b-95c1-a0a54cdf9b94.png"><br>
+Tot slot had ik bij het laatste element een pingpong effect gegeven. 
+Ik heb gebruik gemaakt van een `mousemove` effect waardoor het element de randen van de viewport opzoekt. 
+
+```css
+@keyframes flash {
+  0% {
+    transform: translateX(0);
+  }
+
+  33% {
+    transform: translateX(100vw);
+  }
+
+  66% {
+    transform: translateX(-100vw); 
+  }
+
+  100% {
+    transform: translateX(0); 
+  }
+}
+```
+```js
+interface.addEventListener('mousemove', flashhandler)
+```
